@@ -1,0 +1,3 @@
+/home/arden/Downloads/Pico_code/c/examples/build/CMakeFiles/examples.dir
+/home/arden/Downloads/Pico_code/c/examples/build/CMakeFiles/edit_cache.dir
+/home/arden/Downloads/Pico_code/c/examples/build/CMakeFiles/rebuild_cache.dir

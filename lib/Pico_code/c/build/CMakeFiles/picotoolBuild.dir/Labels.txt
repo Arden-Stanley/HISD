@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/arden/Downloads/Pico_code/c/build/CMakeFiles/picotoolBuild
+/home/arden/Downloads/Pico_code/c/build/CMakeFiles/picotoolBuild.rule
+/home/arden/Downloads/Pico_code/c/build/CMakeFiles/picotoolBuild-complete.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/arden/Downloads/Pico_code/c/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule

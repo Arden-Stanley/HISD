@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/home/arden/Desktop/Projects/HISD/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}

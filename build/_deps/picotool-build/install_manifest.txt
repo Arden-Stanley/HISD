@@ -1,0 +1,7 @@
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/picotool
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/picotoolTargets.cmake
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/picotoolTargets-release.cmake
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/picotoolConfig.cmake
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/enc_bootloader.elf
+/home/arden/Desktop/Projects/HISD/build/_deps/picotool/enc_bootloader_mbedtls.elf
