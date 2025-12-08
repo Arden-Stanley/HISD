@@ -41,6 +41,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("/home/arden/Desktop/Projects/HISD/build/pico-sdk/cmake_install.cmake")
   include("/home/arden/Desktop/Projects/HISD/build/lib/Pico_code/c/cmake_install.cmake")
+  include("/home/arden/Desktop/Projects/HISD/build/lib/cglm/cmake_install.cmake")
 
 endif()
 

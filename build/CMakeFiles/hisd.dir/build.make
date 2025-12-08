@@ -1366,6 +1366,7 @@ hisd.elf: CMakeFiles/hisd.dir/lib/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
 hisd.elf: CMakeFiles/hisd.dir/build.make
 hisd.elf: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
 hisd.elf: lib/Pico_code/c/libmain.a
+hisd.elf: lib/cglm/libcglm.a
 hisd.elf: lib/Pico_code/c/examples/libexamples.a
 hisd.elf: lib/Pico_code/c/lib/LCD/libLCD.a
 hisd.elf: lib/Pico_code/c/lib/OLED/libOLED.a

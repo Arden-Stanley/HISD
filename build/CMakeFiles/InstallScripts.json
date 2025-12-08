@@ -108,7 +108,8 @@
 		"/home/arden/Desktop/Projects/HISD/build/lib/Pico_code/c/lib/LCD/cmake_install.cmake",
 		"/home/arden/Desktop/Projects/HISD/build/lib/Pico_code/c/lib/Fonts/cmake_install.cmake",
 		"/home/arden/Desktop/Projects/HISD/build/lib/Pico_code/c/lib/GUI/cmake_install.cmake",
-		"/home/arden/Desktop/Projects/HISD/build/lib/Pico_code/c/examples/cmake_install.cmake"
+		"/home/arden/Desktop/Projects/HISD/build/lib/Pico_code/c/examples/cmake_install.cmake",
+		"/home/arden/Desktop/Projects/HISD/build/lib/cglm/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

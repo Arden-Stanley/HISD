@@ -95,6 +95,7 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "/home/arden/Desktop/Projects/HISD/lib/Pico_code/c/./lib/LCD"
   "/home/arden/Desktop/Projects/HISD/lib/Pico_code/c/./lib/Infrared"
   "/home/arden/Desktop/Projects/HISD/lib/Pico_code/c/./lib/OLED"
+  "/home/arden/Desktop/Projects/HISD/lib/cglm/include"
   "/home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_stdlib_headers/include"
   "/home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_gpio/include"
   "/home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_base_headers/include"

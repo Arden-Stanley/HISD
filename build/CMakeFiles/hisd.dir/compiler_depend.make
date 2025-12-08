@@ -3493,6 +3493,64 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
   /home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/Fonts/fonts.h \
   /home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/GUI/GUI_Paint.h \
   /home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/LCD/LCD_2in.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/aabb2d.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-mat.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-post.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-pre.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine2d-post.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine2d.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/bezier.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/box.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/cam.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/cglm.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/common.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/plane.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/ortho_rh_no.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp_rh_no.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/project_no.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/view_rh.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/view_rh_no.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/color.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/common.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/curve.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ease.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/euler.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/frustum.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/common.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/handed/euler_to_quat_rh.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/io.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec2.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec3.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec4.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2x3.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2x4.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3x2.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3x4.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4x2.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4x3.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/noise.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/plane.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/project.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/quat.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ray.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/simd/intrin.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/sphere.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/types.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/util.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec2-ext.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec2.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3-ext.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4-ext.h \
+  /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4.h \
   /home/arden/Desktop/Projects/HISD/lib/pico-sdk/lib/cyw43-driver/src/cyw43.h \
   /home/arden/Desktop/Projects/HISD/lib/pico-sdk/lib/cyw43-driver/src/cyw43_config.h \
   /home/arden/Desktop/Projects/HISD/lib/pico-sdk/lib/cyw43-driver/src/cyw43_country.h \
@@ -3562,6 +3620,7 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
   /usr/arm-none-eabi/include/machine/_types.h \
   /usr/arm-none-eabi/include/machine/ieeefp.h \
   /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/math.h \
   /usr/arm-none-eabi/include/newlib.h \
   /usr/arm-none-eabi/include/stdint.h \
   /usr/arm-none-eabi/include/stdio.h \
@@ -3579,11 +3638,15 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
   /usr/arm-none-eabi/include/sys/reent.h \
   /usr/arm-none-eabi/include/sys/stdio.h \
   /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/float.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdalign.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdbool.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdint.h
 
+
+/usr/lib/gcc/arm-none-eabi/14.2.0/include/stdalign.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_pwm/include/hardware/pwm.h:
 
@@ -3591,7 +3654,67 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pwm.h:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4-ext.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3-ext.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec2.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec2-ext.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/util.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/sphere.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/project.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/noise.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4x3.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4x2.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec2.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ease.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/curve.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/color.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/project_no.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/plane.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/common.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/cam.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/box.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/bezier.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine2d.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-pre.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-mat.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/aabb2d.h:
+
 /home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/Fonts/fonts.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/euler.h:
 
 /home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/Config/DEV_Config.h:
 
@@ -3609,6 +3732,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/boot_stage2/include/boot_stage2/config.h:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2x4.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/structure.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/defs.h:
@@ -3620,6 +3745,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_runtime/runtime.c:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec4.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_printf/printf.c:
 
@@ -3633,9 +3760,13 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ray.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_base_headers/include/pico/assert.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/boot_picoboot_headers/include/boot/picoboot_constants.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3x4.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sysinfo.h:
 
@@ -3646,6 +3777,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 /usr/arm-none-eabi/include/sys/types.h:
 
 /usr/arm-none-eabi/include/sys/timespec.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/types.h:
 
 /usr/arm-none-eabi/include/sys/time.h:
 
@@ -3665,6 +3798,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_time_adapter/include/pico/time_adapter.h:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_sync/include/pico/sync.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_time/time.c:
@@ -3674,6 +3809,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_sync/sem.c:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_flash/flash.c:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp_rh_no.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pads_qspi.h:
 
@@ -3688,6 +3825,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_pll/include/hardware/pll.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/psm.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/cglm.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_sync/include/pico/critical_section.h:
 
@@ -3723,7 +3862,11 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_time/timeout_helper.c:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/quat.h:
+
 /usr/arm-none-eabi/include/sys/stdio.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/view_rh_no.h:
 
 /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdatomic.h:
 
@@ -3748,6 +3891,8 @@ CMakeFiles/hisd.dir/src/main.c.o: /home/arden/Desktop/Projects/HISD/src/main.c \
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/code.h:
 
 /usr/arm-none-eabi/include/strings.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/frustum.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_time/include/pico/time.h:
 
@@ -3853,6 +3998,8 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_clocks/clocks.c:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/handed/euler_to_quat_rh.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/lib/cyw43-driver/src/cyw43_stats.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_util/datetime.c:
@@ -3883,6 +4030,8 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/ortho_rh_no.h:
+
 /usr/arm-none-eabi/include/sys/_locale.h:
 
 /usr/arm-none-eabi/include/sys/_timeval.h:
@@ -3892,6 +4041,8 @@ generated/pico_base/pico/config_autogen.h:
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/interp.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/view_rh.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/common/pico_util/include/pico/util/queue.h:
 
@@ -3913,7 +4064,11 @@ generated/pico_base/pico/config_autogen.h:
 
 /usr/arm-none-eabi/include/machine/ieeefp.h:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3x2.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2040/pico_platform/include/pico/platform/cpu_regs.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec3.h:
 
 /usr/arm-none-eabi/include/sys/_sigset.h:
 
@@ -3946,6 +4101,8 @@ generated/pico_base/pico/config_autogen.h:
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c:
 
 /usr/arm-none-eabi/include/sys/_types.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/io.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_pio/pio.c:
 
@@ -4063,6 +4220,8 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine2d-post.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_flash/include/pico/flash.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c:
@@ -4077,7 +4236,13 @@ generated/pico_base/pico/config_autogen.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c:
 
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2x3.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine.h:
+
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/simd/intrin.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/hardware_xosc/xosc.c:
 
@@ -4126,6 +4291,8 @@ generated/pico_base/pico/config_autogen.h:
 /usr/arm-none-eabi/include/c++/14.2.0/cassert:
 
 /usr/arm-none-eabi/include/c++/14.2.0/pstl/pstl_config.h:
+
+/home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-post.h:
 
 /home/arden/Desktop/Projects/HISD/lib/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c:
 

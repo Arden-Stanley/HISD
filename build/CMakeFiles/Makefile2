@@ -66,23 +66,27 @@ CMAKE_BINARY_DIR = /home/arden/Desktop/Projects/HISD/build
 all: CMakeFiles/hisd.dir/all
 all: pico-sdk/all
 all: lib/Pico_code/c/all
+all: lib/cglm/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/hisd.dir/codegen
 codegen: pico-sdk/codegen
 codegen: lib/Pico_code/c/codegen
+codegen: lib/cglm/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
 preinstall: pico-sdk/preinstall
 preinstall: lib/Pico_code/c/preinstall
+preinstall: lib/cglm/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/hisd.dir/clean
 clean: pico-sdk/clean
 clean: lib/Pico_code/c/clean
+clean: lib/cglm/clean
 .PHONY : clean
 
 #=============================================================================
@@ -309,6 +313,25 @@ lib/Pico_code/c/pico-sdk/preinstall:
 # Recursive "clean" directory target.
 lib/Pico_code/c/pico-sdk/clean:
 .PHONY : lib/Pico_code/c/pico-sdk/clean
+
+#=============================================================================
+# Directory level rules for directory lib/cglm
+
+# Recursive "all" directory target.
+lib/cglm/all: lib/cglm/CMakeFiles/cglm.dir/all
+.PHONY : lib/cglm/all
+
+# Recursive "codegen" directory target.
+lib/cglm/codegen: lib/cglm/CMakeFiles/cglm.dir/codegen
+.PHONY : lib/cglm/codegen
+
+# Recursive "preinstall" directory target.
+lib/cglm/preinstall:
+.PHONY : lib/cglm/preinstall
+
+# Recursive "clean" directory target.
+lib/cglm/clean: lib/cglm/CMakeFiles/cglm.dir/clean
+.PHONY : lib/cglm/clean
 
 #=============================================================================
 # Directory level rules for directory pico-sdk
@@ -2537,9 +2560,10 @@ CMakeFiles/hisd.dir/all: lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/all
 CMakeFiles/hisd.dir/all: lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/all
 CMakeFiles/hisd.dir/all: lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/all
 CMakeFiles/hisd.dir/all: lib/Pico_code/c/examples/CMakeFiles/examples.dir/all
+CMakeFiles/hisd.dir/all: lib/cglm/CMakeFiles/cglm.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hisd.dir/build.make CMakeFiles/hisd.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hisd.dir/build.make CMakeFiles/hisd.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=77,78,79,80,81,82,83,84,85,86,87,88,89 "Built target hisd"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=78,79,80,81,82,83,84,85,86,87,88,89,90 "Built target hisd"
 .PHONY : CMakeFiles/hisd.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2556,7 +2580,7 @@ hisd: CMakeFiles/hisd.dir/rule
 # codegen rule for target.
 CMakeFiles/hisd.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/hisd.dir/build.make CMakeFiles/hisd.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=77,78,79,80,81,82,83,84,85,86,87,88,89 "Finished codegen for target hisd"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=78,79,80,81,82,83,84,85,86,87,88,89,90 "Finished codegen for target hisd"
 .PHONY : CMakeFiles/hisd.dir/codegen
 
 # clean rule for target.
@@ -2571,12 +2595,12 @@ CMakeFiles/hisd.dir/clean:
 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/all:
 	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/depend
 	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num= "Built target bs2_default"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=59 "Built target bs2_default"
 .PHONY : pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/all
 
 # Build rule for subdir invocation for target.
 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/rule
@@ -2588,7 +2612,7 @@ bs2_default: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/rule
 # codegen rule for target.
 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num= "Finished codegen for target bs2_default"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=59 "Finished codegen for target bs2_default"
 .PHONY : pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/codegen
 
 # clean rule for target.
@@ -2608,7 +2632,7 @@ pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/all: pico-sdk/src
 
 # Build rule for subdir invocation for target.
 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/rule
@@ -2635,7 +2659,7 @@ pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_bin.dir/clean:
 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/all: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/all
 	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/depend
 	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=64 "Built target bs2_default_library"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num= "Built target bs2_default_library"
 .PHONY : pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2652,7 +2676,7 @@ bs2_default_library: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_libr
 # codegen rule for target.
 pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/codegen: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/all
 	$(MAKE) $(MAKESILENT) -f pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/build.make pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=64 "Finished codegen for target bs2_default_library"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num= "Finished codegen for target bs2_default_library"
 .PHONY : pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/codegen
 
 # clean rule for target.
@@ -2739,12 +2763,12 @@ lib/Pico_code/c/CMakeFiles/main.dir/all: lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.
 lib/Pico_code/c/CMakeFiles/main.dir/all: lib/Pico_code/c/examples/CMakeFiles/examples.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/CMakeFiles/main.dir/build.make lib/Pico_code/c/CMakeFiles/main.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/CMakeFiles/main.dir/build.make lib/Pico_code/c/CMakeFiles/main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=90,91,92,93,94,95,96,97,98,99 "Built target main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=91,92,93,94,95,96,97,98,99 "Built target main"
 .PHONY : lib/Pico_code/c/CMakeFiles/main.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/CMakeFiles/main.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 86
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 78
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/CMakeFiles/main.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/CMakeFiles/main.dir/rule
@@ -2756,7 +2780,7 @@ main: lib/Pico_code/c/CMakeFiles/main.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/CMakeFiles/main.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/CMakeFiles/main.dir/build.make lib/Pico_code/c/CMakeFiles/main.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=90,91,92,93,94,95,96,97,98,99 "Finished codegen for target main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=91,92,93,94,95,96,97,98,99 "Finished codegen for target main"
 .PHONY : lib/Pico_code/c/CMakeFiles/main.dir/codegen
 
 # clean rule for target.
@@ -2771,12 +2795,12 @@ lib/Pico_code/c/CMakeFiles/main.dir/clean:
 lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/build.make lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/build.make lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10 "Built target Config"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9 "Built target Config"
 .PHONY : lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 11
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 10
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/rule
@@ -2788,7 +2812,7 @@ Config: lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/build.make lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10 "Finished codegen for target Config"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9 "Finished codegen for target Config"
 .PHONY : lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/codegen
 
 # clean rule for target.
@@ -2804,12 +2828,12 @@ lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/all: pico-sdk/src/rp2040/bo
 lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/all: lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/build.make lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/build.make lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=32,33,34,35,36,37,38,39,40,41 "Built target Infrared"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=30,31,32,33,34,35,36,37,38 "Built target Infrared"
 .PHONY : lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/rule
@@ -2821,7 +2845,7 @@ Infrared: lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/build.make lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=32,33,34,35,36,37,38,39,40,41 "Finished codegen for target Infrared"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=30,31,32,33,34,35,36,37,38 "Finished codegen for target Infrared"
 .PHONY : lib/Pico_code/c/lib/Infrared/CMakeFiles/Infrared.dir/codegen
 
 # clean rule for target.
@@ -2837,12 +2861,12 @@ lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/all: pico-sdk/src/rp2040/boot_stage
 lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/all: lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/build.make lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/build.make lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=54,55,56,57,58,59,60,61,62,63 "Built target OLED"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=50,51,52,53,54,55,56,57,58 "Built target OLED"
 .PHONY : lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/rule
@@ -2854,7 +2878,7 @@ OLED: lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/build.make lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=54,55,56,57,58,59,60,61,62,63 "Finished codegen for target OLED"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=50,51,52,53,54,55,56,57,58 "Finished codegen for target OLED"
 .PHONY : lib/Pico_code/c/lib/OLED/CMakeFiles/OLED.dir/codegen
 
 # clean rule for target.
@@ -2870,12 +2894,12 @@ lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/all: pico-sdk/src/rp2040/bo
 lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/all: lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/build.make lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/build.make lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31 "Built target Icm20948"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=21,22,23,24,25,26,27,28,29 "Built target Icm20948"
 .PHONY : lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/rule
@@ -2887,7 +2911,7 @@ Icm20948: lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/build.make lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31 "Finished codegen for target Icm20948"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=21,22,23,24,25,26,27,28,29 "Finished codegen for target Icm20948"
 .PHONY : lib/Pico_code/c/lib/Icm20948/CMakeFiles/Icm20948.dir/codegen
 
 # clean rule for target.
@@ -2903,12 +2927,12 @@ lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/all: pico-sdk/src/rp2040/boot_stage2/
 lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/all: lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/build.make lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/build.make lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=42,43,44,45,46,47,48,49,50,51,52,53 "Built target LCD"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=39,40,41,42,43,44,45,46,47,48,49 "Built target LCD"
 .PHONY : lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 21
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/rule
@@ -2920,7 +2944,7 @@ LCD: lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/build.make lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=42,43,44,45,46,47,48,49,50,51,52,53 "Finished codegen for target LCD"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=39,40,41,42,43,44,45,46,47,48,49 "Finished codegen for target LCD"
 .PHONY : lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/codegen
 
 # clean rule for target.
@@ -2935,7 +2959,7 @@ lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/clean:
 lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/all:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/build.make lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/build.make lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=11 "Built target Fonts"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=10 "Built target Fonts"
 .PHONY : lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/all
 
 # Build rule for subdir invocation for target.
@@ -2952,7 +2976,7 @@ Fonts: lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/build.make lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=11 "Finished codegen for target Fonts"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=10 "Finished codegen for target Fonts"
 .PHONY : lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/codegen
 
 # clean rule for target.
@@ -2968,12 +2992,12 @@ lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/all: pico-sdk/src/rp2040/boot_stage2/
 lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/all: lib/Pico_code/c/lib/Config/CMakeFiles/Config.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/build.make lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/build.make lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=12,13,14,15,16,17,18,19,20,21 "Built target GUI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=11,12,13,14,15,16,17,18,19,20 "Built target GUI"
 .PHONY : lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 20
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/rule
@@ -2985,7 +3009,7 @@ GUI: lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/build.make lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=12,13,14,15,16,17,18,19,20,21 "Finished codegen for target GUI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=11,12,13,14,15,16,17,18,19,20 "Finished codegen for target GUI"
 .PHONY : lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/codegen
 
 # clean rule for target.
@@ -3005,12 +3029,12 @@ lib/Pico_code/c/examples/CMakeFiles/examples.dir/all: lib/Pico_code/c/lib/Icm209
 lib/Pico_code/c/examples/CMakeFiles/examples.dir/all: lib/Pico_code/c/lib/LCD/CMakeFiles/LCD.dir/all
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/examples/CMakeFiles/examples.dir/build.make lib/Pico_code/c/examples/CMakeFiles/examples.dir/depend
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/examples/CMakeFiles/examples.dir/build.make lib/Pico_code/c/examples/CMakeFiles/examples.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=65,66,67,68,69,70,71,72,73,74,75,76 "Built target examples"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=68,69,70,71,72,73,74,75,76,77 "Built target examples"
 .PHONY : lib/Pico_code/c/examples/CMakeFiles/examples.dir/all
 
 # Build rule for subdir invocation for target.
 lib/Pico_code/c/examples/CMakeFiles/examples.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 65
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 58
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/Pico_code/c/examples/CMakeFiles/examples.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
 .PHONY : lib/Pico_code/c/examples/CMakeFiles/examples.dir/rule
@@ -3022,13 +3046,45 @@ examples: lib/Pico_code/c/examples/CMakeFiles/examples.dir/rule
 # codegen rule for target.
 lib/Pico_code/c/examples/CMakeFiles/examples.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/examples/CMakeFiles/examples.dir/build.make lib/Pico_code/c/examples/CMakeFiles/examples.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=65,66,67,68,69,70,71,72,73,74,75,76 "Finished codegen for target examples"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=68,69,70,71,72,73,74,75,76,77 "Finished codegen for target examples"
 .PHONY : lib/Pico_code/c/examples/CMakeFiles/examples.dir/codegen
 
 # clean rule for target.
 lib/Pico_code/c/examples/CMakeFiles/examples.dir/clean:
 	$(MAKE) $(MAKESILENT) -f lib/Pico_code/c/examples/CMakeFiles/examples.dir/build.make lib/Pico_code/c/examples/CMakeFiles/examples.dir/clean
 .PHONY : lib/Pico_code/c/examples/CMakeFiles/examples.dir/clean
+
+#=============================================================================
+# Target rules for target lib/cglm/CMakeFiles/cglm.dir
+
+# All Build rule for target.
+lib/cglm/CMakeFiles/cglm.dir/all:
+	$(MAKE) $(MAKESILENT) -f lib/cglm/CMakeFiles/cglm.dir/build.make lib/cglm/CMakeFiles/cglm.dir/depend
+	$(MAKE) $(MAKESILENT) -f lib/cglm/CMakeFiles/cglm.dir/build.make lib/cglm/CMakeFiles/cglm.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=60,61,62,63,64,65,66,67 "Built target cglm"
+.PHONY : lib/cglm/CMakeFiles/cglm.dir/all
+
+# Build rule for subdir invocation for target.
+lib/cglm/CMakeFiles/cglm.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 8
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 lib/cglm/CMakeFiles/cglm.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arden/Desktop/Projects/HISD/build/CMakeFiles 0
+.PHONY : lib/cglm/CMakeFiles/cglm.dir/rule
+
+# Convenience name for target.
+cglm: lib/cglm/CMakeFiles/cglm.dir/rule
+.PHONY : cglm
+
+# codegen rule for target.
+lib/cglm/CMakeFiles/cglm.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f lib/cglm/CMakeFiles/cglm.dir/build.make lib/cglm/CMakeFiles/cglm.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arden/Desktop/Projects/HISD/build/CMakeFiles --progress-num=60,61,62,63,64,65,66,67 "Finished codegen for target cglm"
+.PHONY : lib/cglm/CMakeFiles/cglm.dir/codegen
+
+# clean rule for target.
+lib/cglm/CMakeFiles/cglm.dir/clean:
+	$(MAKE) $(MAKESILENT) -f lib/cglm/CMakeFiles/cglm.dir/build.make lib/cglm/CMakeFiles/cglm.dir/clean
+.PHONY : lib/cglm/CMakeFiles/cglm.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

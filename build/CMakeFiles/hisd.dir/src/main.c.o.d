@@ -96,4 +96,65 @@ CMakeFiles/hisd.dir/src/main.c.o: \
  /home/arden/Desktop/Projects/HISD/lib/Pico_code/c/./lib/LCD/LCD_2in.h \
  /usr/arm-none-eabi/include/stdlib.h \
  /usr/arm-none-eabi/include/machine/stdlib.h \
- /usr/arm-none-eabi/include/alloca.h
+ /usr/arm-none-eabi/include/alloca.h /usr/arm-none-eabi/include/math.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/cglm.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/common.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.0/include/float.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/types.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.0/include/stdalign.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/simd/intrin.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec2.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/util.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec2-ext.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec4-ext.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/vec3-ext.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec2.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec3.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ivec4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4x2.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat4x3.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3x2.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat3x4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2x3.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/mat2x4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-mat.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-pre.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine-post.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/cam.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/plane.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/../common.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/../plane.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/../mat4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/ortho_rh_no.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp_rh_no.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/persp.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/view_rh_no.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/view_rh.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/frustum.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/quat.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/euler.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/handed/euler_to_quat_rh.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/handed/../common.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/noise.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/aabb2d.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/box.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/color.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/io.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/project.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/project_no.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/../vec3.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/clipspace/../vec4.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/sphere.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ease.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/curve.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/bezier.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/ray.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine2d.h \
+ /home/arden/Desktop/Projects/HISD/lib/cglm/include/cglm/affine2d-post.h

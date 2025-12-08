@@ -30,6 +30,8 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/LCD/CMakeLists.txt"
   "/home/arden/Desktop/Projects/HISD/lib/Pico_code/c/lib/OLED/CMakeLists.txt"
   "/home/arden/Desktop/Projects/HISD/lib/Pico_code/c/pico_sdk_import.cmake"
+  "/home/arden/Desktop/Projects/HISD/lib/cglm/CMakeLists.txt"
+  "/home/arden/Desktop/Projects/HISD/lib/cglm/cglm.pc.in"
   "/home/arden/Desktop/Projects/HISD/lib/pico-sdk/CMakeLists.txt"
   "/home/arden/Desktop/Projects/HISD/lib/pico-sdk/cmake/Platform/PICO.cmake"
   "/home/arden/Desktop/Projects/HISD/lib/pico-sdk/cmake/generic_board.cmake"
@@ -161,6 +163,8 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake/Modules/CMakePrintHelpers.cmake"
   "/usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake"
   "/usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake"
+  "/usr/share/cmake/Modules/CPack.cmake"
+  "/usr/share/cmake/Modules/CPackComponent.cmake"
   "/usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
   "/usr/share/cmake/Modules/Compiler/GNU-ASM.cmake"
   "/usr/share/cmake/Modules/Compiler/GNU-C.cmake"
@@ -173,11 +177,13 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake/Modules/FindPackageMessage.cmake"
   "/usr/share/cmake/Modules/FindPython/Support.cmake"
   "/usr/share/cmake/Modules/FindPython3.cmake"
+  "/usr/share/cmake/Modules/GNUInstallDirs.cmake"
   "/usr/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake"
   "/usr/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake"
   "/usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake"
   "/usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake"
   "/usr/share/cmake/Modules/Platform/UnixPaths.cmake"
+  "/usr/share/cmake/Templates/CPackConfig.cmake.in"
   )
 
 # The corresponding makefile is:
@@ -301,6 +307,10 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "lib/Pico_code/c/lib/Fonts/CMakeFiles/CMakeDirectoryInformation.cmake"
   "lib/Pico_code/c/lib/GUI/CMakeFiles/CMakeDirectoryInformation.cmake"
   "lib/Pico_code/c/examples/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "CPackConfig.cmake"
+  "CPackSourceConfig.cmake"
+  "lib/cglm/cglm.pc"
+  "lib/cglm/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
 # Dependency information for all targets:
@@ -320,4 +330,5 @@ set(CMAKE_DEPEND_INFO_FILES
   "lib/Pico_code/c/lib/Fonts/CMakeFiles/Fonts.dir/DependInfo.cmake"
   "lib/Pico_code/c/lib/GUI/CMakeFiles/GUI.dir/DependInfo.cmake"
   "lib/Pico_code/c/examples/CMakeFiles/examples.dir/DependInfo.cmake"
+  "lib/cglm/CMakeFiles/cglm.dir/DependInfo.cmake"
   )

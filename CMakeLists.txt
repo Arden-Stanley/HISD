@@ -11,12 +11,15 @@ pico_sdk_init()
 
 add_subdirectory(lib/Pico_code/c)
 
+add_subdirectory(lib/cglm)
+
 add_executable(hisd src/main.c)
 
 target_link_libraries(hisd 	
     pico_stdlib 
 	pico_cyw43_arch_none
     main
+    cglm
 )
 
 pico_add_extra_outputs(hisd)
